@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О нас — кофейня «Зёрна» | Люди и зёрна</title>
+  <meta name="description" content="История кофейни «Зёрна»: команда, поставщики, философия. Обжариваем сами, дружим с фермами.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/contacts-footer.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+          <ellipse cx="20" cy="20" rx="15" ry="17" fill="#5b3a29"/>
+          <path d="M20 5c-3 5-3 10 0 15s3 10 0 15" fill="none" stroke="#f3ede3" stroke-width="2"/>
+        </svg>
+        <span class="logo__text">Зёрна</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="menu.html">Меню</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="events.html">Афиша</a></li>
+          <li><a href="booking.html">Бронь</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Язык">
+          <button type="button" class="lang__btn" data-lang-switch="ru">RU</button>
+          <button type="button" class="lang__btn" data-lang-switch="en">EN</button>
+          <button type="button" class="lang__btn" data-lang-switch="be">BE</button>
+        </div>
+        <a href="account.html" class="header__account" id="header-account">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span data-i18n="header.login">Войти</span>
+        </a>
+        <a href="shop.html" class="cart-badge" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.5a2 2 0 0 0 2-1.6L21 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="21" r="1.5" fill="currentColor"/>
+            <circle cx="18" cy="21" r="1.5" fill="currentColor"/>
+          </svg>
+          <span class="cart-badge__count" id="cart-count" hidden>0</span>
+        </a>
+      </div>
+      <button class="header__burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumbs container">
+      <a href="index.html">Главная</a>
+      <span>/</span>
+      <span>О нас</span>
+    </nav>
+
+    <section class="section">
+      <div class="container">
+        <div class="about-hero">
+          <div class="about-hero__body" data-reveal>
+            <span class="section__eyebrow">О нас</span>
+            <h1 class="section__title">Люди и зёрна</h1>
+            <p style="max-width:560px;margin-top:16px;color:var(--c-gray-600);font-size:17px;">
+              «Зёрна» начались в 2019 году с маленькой кофеварки, двух чемоданов зелёного кофе
+              и веры в то, что в Минске должно быть место, где время замедляется.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__year">2019</span>
+            <div>
+              <h3>Первая чашка</h3>
+              <p>Открылись на Революционной с 6 посадочными местами и одной кофемолкой.</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__year">2021</span>
+            <div>
+              <h3>Своя обжарка</h3>
+              <p>Купили обжарочную машину и начали работать напрямую с фермами.</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__year">2023</span>
+            <div>
+              <h3>Лауреат «Чашки года»</h3>
+              <p>Наш фильтр Эфиопия Иргачефф занял второе место на национальном чемпионате.</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <span class="timeline__year">2026</span>
+            <div>
+              <h3>Сегодня</h3>
+              <p>Восемь человек в команде, три крана, своя пекарня и магазин зёрен.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal>Команда</span>
+            <h2 class="section__title" data-reveal>Люди за стойкой</h2>
+          </div>
+        </div>
+        <div class="grid grid--cards" id="team-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal>Поставщики</span>
+            <h2 class="section__title" data-reveal>Наши фермы и обжарщики</h2>
+          </div>
+        </div>
+        <div class="partners" id="partners-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--light">
+          <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+            <ellipse cx="20" cy="20" rx="15" ry="17" fill="#f3ede3"/>
+            <path d="M20 5c-3 5-3 10 0 15s3 10 0 15" fill="none" stroke="#5b3a29" stroke-width="2"/>
+          </svg>
+          <span class="logo__text">Зёрна</span>
+        </a>
+        <p>Спешелти кофейня в центре Минска.</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Кофейня «Зёрна». Все цены — в BYN.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/page-index.js"></script>
+</body>
+            </html>
