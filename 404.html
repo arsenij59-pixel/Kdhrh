@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страница не найдена — кофейня «Зёрна»</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <style>
+    .e404 { min-height: 100vh; display: grid; place-items: center; text-align: center;
+      padding: 40px 20px; background: linear-gradient(160deg, #f3ede3 0%, #e8ddcb 100%); color: #3a2820; }
+    .e404__code { font-family: 'Playfair Display', serif; font-size: clamp(100px, 24vw, 220px);
+      line-height: 1; color: #5b3a29; margin-bottom: 8px; }
+    .e404 h1 { font-family: 'Playfair Display', serif; font-size: clamp(26px, 5vw, 44px); margin-bottom: 12px; }
+    .e404 p { color: #6b5b48; max-width: 480px; margin: 0 auto 26px; }
+    .e404__actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  </style>
+</head>
+<body>
+  <main class="e404">
+    <div>
+      <div class="e404__code">404</div>
+      <h1>Такой страницы нет</h1>
+      <p>Возможно, кофе уже выпит или ссылка устарела. Вернитесь на главную или в меню.</p>
+      <div class="e404__actions">
+        <a href="./index.html" class="btn btn--primary">На главную</a>
+        <a href="./menu.html" class="btn btn--ghost">В меню</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
