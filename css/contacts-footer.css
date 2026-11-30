@@ -1,0 +1,58 @@
+.contact {
+  display: grid; gap: 40px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 900px) { .contact { grid-template-columns: 1fr 1fr; align-items: start; } }
+.contact__lead {
+  color: rgba(255, 255, 255, .82);
+  margin: 16px 0 26px;
+  max-width: 460px;
+}
+.contact__list { display: flex; flex-direction: column; gap: 14px; }
+.contact__list li {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 14px 0;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+.contact__list li span {
+  font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--c-warm); font-weight: 700;
+}
+.contact__list li strong,
+.contact__list li a { color: #fff; font-weight: 500; }
+.contact__list li a:hover { color: var(--c-warm); }
+
+/* на светлом фоне */
+.booking-card .contact__list li { border-color: var(--c-gray-200); }
+.booking-card .contact__list li span { color: var(--c-copper); }
+.booking-card .contact__list li strong,
+.booking-card .contact__list li a { color: var(--c-ink); }
+.booking-card .contact__list li a:hover { color: var(--c-copper); }
+
+.footer {
+  background: var(--c-brown-deep);
+  color: rgba(255, 255, 255, .78);
+  padding: 60px 0 24px;
+}
+.footer__inner {
+  display: grid; gap: 36px;
+  grid-template-columns: 1fr;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(255, 255, 255, .1);
+}
+@media (min-width: 800px) { .footer__inner { grid-template-columns: 1.3fr 2fr; } }
+.footer__brand p { margin-top: 14px; max-width: 320px; font-size: 14px; }
+.footer__nav { display: grid; gap: 24px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 600px) { .footer__nav { grid-template-columns: repeat(3, 1fr); } }
+.footer__nav h4 {
+  font-family: var(--font-display);
+  color: var(--c-cream); font-size: 16px;
+  margin-bottom: 12px;
+}
+.footer__nav ul { display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.footer__nav a:hover { color: var(--c-warm); }
+.footer__bottom {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  padding-top: 22px;
+  font-size: 13px; color: rgba(255, 255, 255, .5);
+}
